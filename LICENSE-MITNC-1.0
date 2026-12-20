@@ -1,5 +1,12 @@
-MIT + NO CLAUDE License (MITNC-1.0)
+MIT + NO CLAUDE License (MITNC-1.0) — scoped to Junwei Zhao's modifications/contributions only
 SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
+SCOPE. This license applies only to the contributions made by Junwei Zhao in
+this repository (the "Work"). Elk is a joint project that includes
+contributions from other authors (see upstream szpyxlwoni/Elk). The upstream
+README declares the MIT License, although no LICENSE file is present in
+either repository; those contributions remain under their own terms and are
+not covered by this license or relicensed here.
 
 Copyright (c) 2026 Junwei Zhao
 
